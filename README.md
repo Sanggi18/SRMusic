@@ -34,51 +34,21 @@ Get it from the [GitHub Releases](https://github.com/Sanggi18/SRMusic/releases).
 
 ---
 
-## 🎵 Audio
-
-Send pure, untouched audio straight to your external USB DAC, or switch between AAudio, OpenSL ES, and AudioTrack with Stereo Balance and Spectrogram inspection.
+## 📱 Screenshots
 
 ![Audio](screenshots/audio.webp)
 
-## 🎚️ Parametric EQ & Live Squiglink AutoEQ
-
-Tune your IEMs or headphones with a 10-Band EQ, precision Parametric EQ, or pull real Squiglink measurements and fit target curves right inside SRMusic.
-
 ![Parametric EQ](screenshots/parametric-eq.webp)
-
-## 📝 Word-by-Word Synced Lyrics & File Embed
-
-Automatic online lyrics with syllable-level sync, multi-line view, pronunciation guides, Japanese furigana, translations, and one-tap embed straight to your song files.
 
 ![Lyrics](screenshots/lyrics.webp)
 
-## 🎨 Handcrafted UI. Zero AI-Slop Design.
-
-Clean Material You home feed, smart folder browser, and effortless navigation — thoughtfully designed for fast one-handed music listening.
-
 ![UI](screenshots/ui.webp)
-
-## 🖼️ Player Themes
-
-Six handcrafted visual atmospheres that adapt to your album art — from pure minimal to dynamic glow and mesh gradients.
 
 ![Player Themes](screenshots/themes.webp)
 
-## 🖼️ Artwork Styles
-
-Switch between classic rounded, circular, edge-to-edge full cover, or expressive organic shapes.
-
 ![Artwork Styles](screenshots/artwork-styles.webp)
 
-## 🎛️ Playback Controls
-
-Pick your favorite control layout — from clean classic buttons to bold Material 3 Expressive pills.
-
 ![Playback Controls](screenshots/playback-controls.webp)
-
-## 📊 Progress Bar Styles
-
-Seven distinct seekbar styles including animated Wave, real audio Waveform, Capsule, Material 3, and New Bar.
 
 ![Progress Bar Styles](screenshots/progress-bar.webp)
 
