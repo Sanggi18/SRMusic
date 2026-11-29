@@ -82,7 +82,7 @@ Get it from the [GitHub Releases](https://github.com/Sanggi18/SRMusic/releases).
 | **Image Loading** | Hand-rolled (no Coil / Glide) |
 | **Async** | Kotlin Coroutines & Flow |
 | **Metadata** | [TagLib](https://github.com/Kyant0/taglib) (read + write tags) |
-| **Lyrics** | LRCLIB, LyricsPlus, BetterLyrics |
+| **Lyrics** | [LRCLIB](https://lrclib.net), [LyricsPlus (YouLyPlus)](https://github.com/ibratabian17/YouLyPlus), [Better Lyrics](https://github.com/boidushya/better-lyrics), [Zarz-LRC](https://api.zarz.moe), [LRC.red](https://lrc.red), [KuGou](https://www.kugou.com) |
 | **AutoEq** | [squig.link](https://squig.link/) |
 
 ---
