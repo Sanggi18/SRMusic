@@ -36,21 +36,17 @@ Get it from the [GitHub Releases](https://github.com/Sanggi18/SRMusic/releases).
 
 ## 📱 Screenshots
 
-![Audio](screenshots/audio.webp)
+![Artwork Styles](screenshots/artwork-styles.webp)
+
+![Player Themes](screenshots/themes.webp)
 
 ![Parametric EQ](screenshots/parametric-eq.webp)
 
 ![Lyrics](screenshots/lyrics.webp)
 
+![Audio](screenshots/audio.webp)
+
 ![UI](screenshots/ui.webp)
-
-![Player Themes](screenshots/themes.webp)
-
-![Artwork Styles](screenshots/artwork-styles.webp)
-
-![Playback Controls](screenshots/playback-controls.webp)
-
-![Progress Bar Styles](screenshots/progress-bar.webp)
 
 ---
 
