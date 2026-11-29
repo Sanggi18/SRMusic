@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.svg" height="128">
+  <img src="logo.webp" height="128">
   <h1 align="center">SRMusic 🎵</h1>
 </p>
 
