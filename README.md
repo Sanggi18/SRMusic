@@ -20,9 +20,9 @@ tunes itself to your earphones, and sings along word by word. All in under 10 MB
 
 | File | For | Size | Download |
 |---|---|---|---|
-| `arm64-v8a` | Almost every phone from recent years. Choose this one if unsure. | 6.0 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.1/SRMusic-1.1.1-arm64-v8a.apk) |
-| `armeabi-v7a` | Older 32-bit phones | 5.8 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.1/SRMusic-1.1.1-armeabi-v7a.apk) |
-| `universal` | Works on both | 10.4 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.1/SRMusic-1.1.1-universal.apk) |
+| `arm64-v8a` | Almost every phone from recent years. Choose this one if unsure. | 6.0 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.2/SRMusic-1.1.2-arm64-v8a.apk) |
+| `armeabi-v7a` | Older 32-bit phones | 5.8 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.2/SRMusic-1.1.2-armeabi-v7a.apk) |
+| `universal` | Works on both | 10.4 MB | [Download](https://github.com/Sanggi18/SRMusic/releases/download/1.1.2/SRMusic-1.1.2-universal.apk) |
 
 <!-- download:end -->
 
